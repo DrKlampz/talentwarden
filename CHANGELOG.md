@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.15
+
+- Fixed: Balance and Restoration Druid talents now match the November 25 talent rework. Improved Wrath is Starlight Wrath, Improved Moonfire is Moon and Stars, Moonfury is Dreamstate, and Improved Starfire has 2 ranks instead of 5. Their level plans and builds had talents that no longer exist. Every other spec was checked against the game and is correct
+
 ## v0.2.14
 
 - New: the issue window (/issues) has a "Copy for Discord" button: it puts the issues in a message ready to paste into a Discord DM (add-ons cannot reach Discord themselves). Routine records such as a throttled auction house or a sound that played are filed under Notes, not counted as issues
