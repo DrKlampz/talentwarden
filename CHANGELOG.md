@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.16
+
+- New: 24 more corner pieces to choose from under Options and looks > Artwork > Corner pieces: Chinese fret, cloud and wave, Celtic knots, scrollwork, flourishes and geometric styles
+
 ## v0.2.15
 
 - Fixed: Balance and Restoration Druid talents now match the November 25 talent rework. Improved Wrath is Starlight Wrath, Improved Moonfire is Moon and Stars, Moonfury is Dreamstate, and Improved Starfire has 2 ranks instead of 5. Their level plans and builds had talents that no longer exist. Every other spec was checked against the game and is correct
