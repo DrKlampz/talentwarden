@@ -869,6 +869,19 @@ SlashCmdList["TALENTWARDEN"] = function(msg)
             end
         end
         ns.Print("no such spec. These: " .. table.concat(E.SpecsForClass(class), ", "))
+    elseif cmd == "nodes" then
+        local list, trees = E.AllNodes()
+        if #list == 0 then ns.Print("the game reported no talent nodes (is this character's talent data loaded?).") return end
+        local hidden = 0
+        for _, n in ipairs(list) do if not n.visible then hidden = hidden + 1 end end
+        ns.Print(("%d talent nodes in %d tree(s); %d marked hidden by the game."):format(#list, trees, hidden))
+        local all = rest:lower() == "all"
+        for _, n in ipairs(list) do
+            if all or not n.visible then
+                ns.Print(("%s%s  %d/%d  tree %d  (%s, %s)  id %s"):format(n.visible and "" or "|cffff8040HIDDEN|r ", n.name, n.rank, n.max, n.tree, tostring(n.x), tostring(n.y), tostring(n.nodeID)))
+            end
+        end
+        if not all and hidden == 0 then ns.Print("none hidden. /tw nodes all lists every node.") end
     elseif cmd == "builds" then
         local res = UI.Current(true)
         if not res then return end

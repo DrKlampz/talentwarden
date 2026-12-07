@@ -356,6 +356,41 @@ function E.ReadOwned()
     return owned
 end
 
+-- Every talent node the game reports, including ones its own screen does not show.
+-- Returns a list of { name, rank, max, visible, tree, x, y, nodeID } and the number of trees.
+function E.AllNodes()
+    local out = {}
+    local configID = C_ClassTalents and C_ClassTalents.GetActiveConfigID and C_ClassTalents.GetActiveConfigID()
+    if not (C_Traits and configID and not IsSecret(configID)) then return out, 0 end
+    local trees = 0
+    pcall(function()
+        local info = C_Traits.GetConfigInfo(configID)
+        if not info or not info.treeIDs then return end
+        trees = #info.treeIDs
+        for treeIdx, treeID in ipairs(info.treeIDs) do
+            for _, nodeID in ipairs(C_Traits.GetTreeNodes(treeID) or {}) do
+                local node = C_Traits.GetNodeInfo(configID, nodeID)
+                if node and not IsSecret(node.ID) then
+                    local names = {}
+                    for _, entryID in ipairs(node.entryIDs or {}) do
+                        local entry = C_Traits.GetEntryInfo(configID, entryID)
+                        local def = entry and entry.definitionID and C_Traits.GetDefinitionInfo(entry.definitionID)
+                        local n = def and def.spellID and SpellName(def.spellID)
+                        names[#names + 1] = n or ("entry " .. tostring(entryID))
+                    end
+                    out[#out + 1] = {
+                        name = #names > 0 and table.concat(names, " / ") or ("node " .. tostring(nodeID)),
+                        rank = node.ranksPurchased or node.currentRank or 0, max = node.maxRanks or 0,
+                        visible = node.isVisible ~= false, tree = treeIdx, nodeID = nodeID,
+                        x = tonumber(node.posX), y = tonumber(node.posY),
+                    }
+                end
+            end
+        end
+    end)
+    return out, trees
+end
+
 function E.RankOf(owned, step)
     local a = step.spell and owned.byID[step.spell] or 0
     local b = owned.byName[Norm(step.name)] or 0

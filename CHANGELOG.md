@@ -2,6 +2,7 @@
 
 ## v0.2.16
 
+- New: /tw nodes lists every talent node the game reports and flags any it hides (/tw nodes all lists them all)
 - New: 24 more corner pieces to choose from under Options and looks > Artwork > Corner pieces: Chinese fret, cloud and wave, Celtic knots, scrollwork, flourishes and geometric styles
 
 ## v0.2.15
