@@ -10,7 +10,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     env:
-      CF_API_KEY: ${{ secrets.CF_API_KEY || secrets.CURSEFORGE }}
+      CF_API_KEY: ${{ secrets.CF_API_KEY || secrets.CURSEFORGE || secrets.CURSE || secrets.CF_API_TOKEN || secrets.CURSEFORGE_API_KEY || secrets.CURSEFORGE_TOKEN || secrets.CURSE_API_KEY || secrets.CURSEFORGE_API_TOKEN }}
       WAGO_API_TOKEN: ${{ secrets.WAGO_API_TOKEN || secrets.WAGO || secrets.WAGO_API_KEY || secrets.KEY }}
       GITHUB_OAUTH: ${{ secrets.GITHUB_TOKEN }}
     permissions:
