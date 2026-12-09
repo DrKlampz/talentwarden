@@ -14,6 +14,7 @@
 Core.lua
 IssueLog.lua
 Look.lua
+Changelog.lua
 LookSetup.lua
 DataA.lua
 DataB.lua
