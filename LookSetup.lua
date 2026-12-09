@@ -58,7 +58,6 @@ ns.WinLook.Setup({
     options = Options,
     title = "Talentwarden",
     slash = "talentwardenlook",
-    syncDefault = false,
     media = "Interface\\AddOns\\Talentwarden\\Media\\",
     db = function() return TalentwardenDB end,
     windows = {
