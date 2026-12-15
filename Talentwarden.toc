@@ -20,3 +20,4 @@ DataA.lua
 DataB.lua
 Engine.lua
 UI.lua
+VersionCheck.lua
