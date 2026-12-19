@@ -2,7 +2,7 @@
 
 ## v0.2.20
 
-- Updated: talent builds re-checked against the current guides. New builds: Melee Weaving Hunter (Survival), Pandemic (Destruction), Venom (Combat). Updated builds: Holy Paladin, Holy Priest, Assassination, Combat, Enhancement, Demonology, Arms, and the Demonic Sacrifice Destruction build.
+- Updated: every talent build was re-checked against the current guides. New builds: Melee Weaving Hunter, Pandemic Destruction, Venom Combat, Raid and Dungeon Farming Protection Warrior. Updated builds: Balance Druid, Holy Paladin, Holy Priest, Assassination, Combat, Subtlety, Enhancement, Affliction, Demonology, Destruction, Fury, Arms and the Bear Tank build.
 
 ## v0.2.19
 
