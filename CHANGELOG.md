@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.20
+
+- Updated: talent builds re-checked against the current guides. New builds: Melee Weaving Hunter (Survival), Pandemic (Destruction), Venom (Combat). Updated builds: Holy Paladin, Holy Priest, Assassination, Combat, Enhancement, Demonology, Arms, and the Demonic Sacrifice Destruction build.
+
 ## v0.2.19
 
 - Fixed: the shared Welcome and What's new windows now wear the same look as every other window (faction colors, crest, close button) instead of a plain dark box. They are also listed with the other windows in the look options.
