@@ -2,6 +2,7 @@
 local C = _G.AddonChangelog or {}
 _G.AddonChangelog = C
 C["Talentwarden"] = {
+    { v = "0.2.21", "Fixed: characters with two-part names (like Dr Flamel) are now handled in the update check, so you are never mistaken for someone else, and the issue report's Discord text shows your whole name." },
     { v = "0.2.20", "Updated: every talent build was re-checked against the current guides. New builds: Melee Weaving Hunter, Pandemic Destruction, Venom Combat, Raid and Dungeon Farming Protection Warrior. Updated builds: Balance Druid, Holy Paladin, Holy Priest, Assassination, Combat, Subtlety, Enhancement, Affliction, Demonology, Destruction, Fury, Arms and the Bear Tank build." },
     { v = "0.2.19", "Fixed: the shared Welcome and What's new windows now wear the same look as every other window (faction colors, crest, close button) instead of a plain dark box. They are also listed with the other windows in the look options." },
     { v = "0.2.18", "New: Update check: each addon now tells you in chat, once, when a newer version is out. Players running it share their version with guildmates and group members, and anyone with an older copy is told. Nothing is sent to any website." },
@@ -13,5 +14,4 @@ C["Talentwarden"] = {
     { v = "0.2.12", "New: crests for the window watermark. Pick one from the watermark/emblem list in the Look options: the Horde and Alliance crests, the Alliance lion, Kirin Tor, a Horde symbol, and a crest for every race (Human, Dwarf, Night Elf, Gnome, Draenei, Worgen, Orc, Troll, Tauren, Forsaken, Blood Elf, Goblin, Pandaren). The race and faction crests always show in their own colors" },
     { v = "0.2.11", "The talents to take now follow the points you can spend: with 3 unspent points, the next 3 points glow (it used to be a fixed count). You can still pick a fixed number in the options.", "Plans are put in an order the game lets you follow: a talent that needs 5 points in the rows above it is no longer suggested before those points. Every point now shows the level you take it at." },
     { v = "0.2.10", "Each character now keeps its own spec guide and chosen build. Before, two characters of the same class shared them. Your options, looks and own custom builds are still shared. What you had set up before goes to the first character that plays." },
-    { v = "0.2.9", "Redrawn anarchy symbol with a hand-brushed, worn look" },
 }

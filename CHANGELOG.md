@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.2.21
+
+- Fixed: characters with two-part names (like Dr Flamel) are now handled in the update check, so you are never mistaken for someone else, and the issue report's Discord text shows your whole name.
+
 ## v0.2.20
 
 - Updated: every talent build was re-checked against the current guides. New builds: Melee Weaving Hunter, Pandemic Destruction, Venom Combat, Raid and Dungeon Farming Protection Warrior. Updated builds: Balance Druid, Holy Paladin, Holy Priest, Assassination, Combat, Subtlety, Enhancement, Affliction, Demonology, Destruction, Fury, Arms and the Bear Tank build.
